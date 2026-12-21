@@ -1,0 +1,4 @@
+Component	Movement	Possible joint
+Main boom (upper arm)			Rotates around base pivot	Revolute
+Secondary arm (stick / lower arm)	Rotates around elbow pivot 	Revolute
+Bucket (with linkage)			Rotates around wrist pivot	Revolute
